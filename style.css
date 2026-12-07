@@ -59,3 +59,7 @@ button {
 
     cursor: pointer;
 }
+button:hover {
+    background: #1d4ed8;
+    transition: 0.3s;
+}
